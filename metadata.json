@@ -1,0 +1,5 @@
+{
+  "name": "BTP Enterprise Hub",
+  "description": "A modern enterprise dashboard for managing BTP services and assets, featuring real-time API integration and a professional Fiori-inspired design.",
+  "requestFramePermissions": []
+}
